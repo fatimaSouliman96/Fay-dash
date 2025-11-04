@@ -1,0 +1,15 @@
+.contact{
+    overflow-y: scroll;
+    width: 100%;
+    height: fit-content;
+}
+.contact::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 0.5rem;
+    border: 2px solid #D7E6EA;
+}
+.contact::-webkit-scrollbar-thumb{
+    width: 10px;
+    border-radius: 0.5rem;
+    background-color: #D7E6EA;
+}

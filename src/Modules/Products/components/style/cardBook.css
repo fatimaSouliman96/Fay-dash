@@ -1,0 +1,219 @@
+.menu-list{
+    transform: translateY(-100%);
+    position: absolute;
+    background-color: #071321;
+    border-radius: 0.5rem;
+    right: 0rem;
+    color: white;
+    z-index: 9;
+    width: 220px;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: 0.7s ease-in;
+    gap: 0.4rem;
+    justify-content: center;
+}
+.show-list{
+    transform: translateY(0px);
+    transition: 0.7s ease-in;
+}
+.menu-list li{
+    display: flex;
+    align-items: center;
+    padding: 0 0.5rem;
+    font-weight: 500;
+}
+.menu-list li:hover{
+    background-color: #D7E6EA;
+    color: #071321!important;
+    transition: 0.7s ease;
+    cursor: pointer;
+}
+
+.menu-list .file-btn{
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+    padding-left: 1rem;
+}
+
+.menu-list .edit-btn , .menu-list .del-btn , .menu-list .best-btn{
+    padding-left: 0.9rem;
+}
+.menu-list .edit-btn svg , .menu-list .del-btn svg , .menu-list .best-btn svg, .menu-list .file-btn svg{
+    margin-right: 1rem;
+}
+.notbest{
+    color: #D7E6EA;
+}
+.best{
+    color:yellow!important;
+}
+.files{
+    position: absolute;
+    background-color: #071321;
+    border-radius: 1rem;
+    right: 13.5rem;
+    bottom: 0;
+    height: 95%;
+    display: flex!important;
+    justify-content: space-between;
+    width: 80%;
+    transition: 0.7s ease-in;
+    transform: translateY(-107%);
+    z-index: 1!important;
+}
+.show-files{
+    transform: translateY(0px);
+    transition: 0.7s ease-in-out;
+}
+.files .last{
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+.files .first{
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+.files li{
+    padding: 0.2rem;
+}
+.file{
+    font-size: 1rem;
+    width: 100%!important;
+    cursor: pointer;
+    padding-left: 2rem!important;
+}
+
+.file:hover{
+    background-color: #071321;
+    transition: 0.7s ease;
+}
+.un-show{
+    display: none;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur(10px);
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right , #f2f3f4, rgba(0, 0, 0, 0.13) , #f2f3f4) ;
+    z-index: 99;
+}
+.show-pdf{
+    display: flex!important;
+}
+.show{
+    display: inline!important;
+    color: black!important;
+    transition: 1s ease;
+}
+
+.ebook-file{
+    background-color: #071321;
+    border-radius: 0.5rem;
+    color: white;
+    width:100%;
+    top: 6rem;
+    right: 12rem;
+    transition: 0.7s ease-in;
+    height: 100%;
+    overflow: hidden scroll;
+}
+.list{
+    position: absolute;
+    display: none;
+    border-radius: 0.5rem;
+    width:85px;
+    top: 6rem;
+    right: 12rem;
+    transition: 0.7s ease-in;
+    height: 5rem;
+}
+.ebook-file::-webkit-scrollbar{
+    width: 0.5rem;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #D7E6EA;
+}
+.ebook-file::-webkit-scrollbar-thumb{
+    background-color: #071321;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+.cardsFiles{
+    top: 7rem!important;
+}
+.cardsFiles .triangle{
+    top: 1.4rem;
+}
+.triangle{
+    background-color: #071321;
+    position: absolute;
+    clip-path: polygon(50% 0%, 0 78%, 100% 77%);
+    top: 0.2rem;
+    left: 5rem;
+    width: 15px;
+    height: 15px;
+    rotate: 90deg;
+    z-index: 9;
+    display: block!important;
+}
+.ebook-file li{
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+.ebook-file li:hover{
+    background-color: #f2f3f4;
+    transition: 0.7s ease;
+    color: #071321;
+
+}
+.showFiles{
+    display: block!important;
+    transition: 0.7s ease-in;
+}
+
+.chose{
+    color: yellow!important;
+}
+.unchose{
+    color: white;
+}
+.text{
+    height: fit-content!important;
+}
+.card-book{
+    overflow: hidden!important;
+    width: 100%!important;
+    height: 13rem!important;
+    position: relative;
+    background-color: white;
+}
+.unabout{
+    display: none!important;
+}
+.show-about{
+    position: absolute;
+    display: block!important;   
+    top: 0!important;
+    left: 0!important;
+    height: 100%;
+    
+}
+.more-about{
+    overflow: scroll;
+}
+
+.more-about>div::-webkit-scrollbar{
+    width: 15px;
+    background-color: #f2f3f4;
+    
+  }
+  .more-about>div::-webkit-scrollbar-thumb{
+    background-color: #D7E6EA;
+    box-shadow: inset 1px -1px 5px 1px rgba(182, 176, 176, 0.418);
+    border-radius: 1rem;
+  }

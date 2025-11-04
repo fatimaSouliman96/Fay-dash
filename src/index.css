@@ -1,0 +1,20 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+body::-webkit-scrollbar{
+  width: 15px;
+  background-color: #f2f3f4;
+  
+}
+body::-webkit-scrollbar-thumb{
+  background-color: #D7E6EA;
+  box-shadow: inset 1px -1px 5px 1px rgba(182, 176, 176, 0.418);
+  border-radius: 1rem;
+}
+

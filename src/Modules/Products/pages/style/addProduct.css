@@ -1,0 +1,118 @@
+.unshow{
+    position: absolute;
+    width: 20%;
+    height: 20%;
+    top: 0;
+    left: 9rem;
+    z-index: 999;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4rem;
+}
+.show{
+    display: flex!important;
+}
+
+.submit-ptn{
+    border: none;
+    color: white;
+    background-color: #071321;
+    border-radius: 1rem;
+    padding: 0.2rem;
+    width: 40%;
+    height: 45px;
+}
+
+.form-div{
+    display: grid;
+    grid-template-columns: 55% auto;
+    grid-template-rows: repeat(16, auto);
+    gap: 1rem;
+    padding-top: 1rem;
+}
+.form-div div{
+    background-color: white;
+    border-radius: 1rem;
+    padding: 0.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.en-inputs{
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
+.ar-inputs{
+    grid-row-start: 4;
+    grid-row-end: 7;
+}
+.ck-editor .ck-editor__top{
+    border-top-right-radius: 0.5rem!important;
+    border-top-left-radius: 0.5rem;
+}
+.ck-editor{
+    border-radius: 0.5rem;
+}
+.ck-editor p{
+    font-size: 0.8rem;
+    color: gray;
+}
+.div-cards{
+    grid-row-start: 6;
+    grid-row-end: 7;
+}
+/* .div-ebook{
+    grid-row-start: 7;
+    grid-row-end: 8;
+} */
+.img-input{
+    grid-row-start: 1;
+    grid-row-end: 3;
+    padding: 0.75rem!important;
+}
+.status-box{
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+.catrgory-box{
+    grid-row-start: 4;
+    grid-row-end: 6;
+}
+/* .files-inputs{
+    grid-row-start: 6;
+    grid-row-end: 8;
+} */
+.contanir{
+    margin-left: 0.5rem;
+    margin-bottom: 1rem;
+    border: 2px dashed gray;
+    border-image-width: 1px;
+    padding-top: 2rem!important;
+}
+.img-input #img-file{
+    visibility: hidden;
+}
+.label{
+    position: absolute;
+    bottom: -1.5rem;
+    display: block!important;
+}
+.file-div{
+    display: flex!important;
+    flex-direction: row!important;
+    align-items: center;
+    border-radius: 0.3rem!important;
+}
+.input-file{
+    width: 100%!important;
+}
+.input-file::-webkit-file-upload-button{
+    visibility: hidden;
+    width: 0px;
+}
+input:focus{
+    border: none!important;
+    outline: white!important;
+}

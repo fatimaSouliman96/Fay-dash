@@ -1,0 +1,40 @@
+.card-category{
+    background-color: white;
+    cursor: pointer;
+    width: 24%;
+}
+.card-category:hover .desc-text{
+    height: 17.5rem;
+    overflow-y: visible;
+    transition: 0.7s ease;
+}
+.card-category .desc-text{
+    height: 4.5rem;
+    overflow-y: hidden;
+    margin-bottom: 0.3rem;
+}
+.book-counter:hover+.bob{
+    visibility: visible;
+}
+.bob{
+    visibility: hidden;
+    position: absolute;
+    background-color: #071321;
+    color: white;
+    font-size: 1rem;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+    left: 2rem;
+    bottom: 0.7rem;
+}
+p::-webkit-scrollbar{
+    width: 6px;
+    background-color: transparent;
+    border-radius: 1rem;
+    
+  }
+  p::-webkit-scrollbar-thumb{
+    background-color: #071321;
+    box-shadow: inset 1px -1px 5px 1px rgba(182, 176, 176, 0.418);
+    border-radius: 1rem;
+  }

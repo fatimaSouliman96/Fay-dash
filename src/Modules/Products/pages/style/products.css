@@ -1,0 +1,23 @@
+.filter-item:hover>span{
+    width: 100%!important;
+    transition: 0.7s ease;
+}
+.setChossen{
+    width: 100%!important;
+    transition: 0.7s ease;
+}
+.none{
+    display: none;
+}
+.showPro{
+    display: block!important;
+}
+
+.notallowed{
+    opacity: 0.4;
+    cursor: no-drop;
+}
+.allowed{
+    opacity: 1;
+    cursor: pointer;
+}

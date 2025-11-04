@@ -1,0 +1,28 @@
+.coment{
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background-color: white!important;
+    height: fit-content!important;
+   
+}
+.coment:hover{
+    border-color: #071321;
+   
+}
+
+.replay{
+    border: 1px solid  transparent;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background-color: white;
+}
+.none{
+    display: none;
+}
+.show-replay{
+    display: block;
+}
+.unapp{
+    background-color: gray!important;
+}

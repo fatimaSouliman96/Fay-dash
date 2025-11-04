@@ -1,0 +1,26 @@
+.slider-rating .swiper {
+  width: 100%;
+  height: 85vh;
+  padding-top: 2rem;
+}
+
+.slider-rating .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  height: 70%!important;
+  background: #fff;
+  width: 50%!important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem!important;
+  
+}
+.slider-rating .swiper-button-next ,.slider-rating .swiper-button-prev{
+  color: #071321!important;
+  margin-top: 10rem!important;
+}
+.slider-rating .swiper-pagination{
+  font-weight: 700;
+  font-size: 1.5rem;
+}

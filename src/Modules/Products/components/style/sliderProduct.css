@@ -1,0 +1,36 @@
+.slider-pro .swiper {
+  width: 100%!important;
+  height: 90vh!important;
+  padding-top: 2rem!important;
+}
+
+.slider-pro .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+}
+
+.slider-pro .swiper-slide{
+  width: 100%;
+  height: 95%!important;
+  background-color: transparent!important;
+}
+
+.slider-pro .swiper-grid-column > .swiper-wrapper {
+  height: 100%!important;
+  display: grid!important;
+  grid-template-rows: 40% 40%!important;
+  grid-auto-flow: column!important;
+  /* row-gap: -15rem!important; */
+  overflow-y: unset!important;
+}
+
+
+.slider-pro .swiper-button-next ,.slider-pro .swiper-button-prev{
+  color: #071321!important;
+  margin-top: 13rem!important;
+}
+.slider-pro .swiper-pagination{
+  font-weight: 700;
+  font-size: 1.5rem;
+}
